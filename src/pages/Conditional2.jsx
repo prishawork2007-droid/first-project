@@ -1,5 +1,5 @@
 import React from 'react'
-const time=25
+const time=7
 function Morning(){
     return(
         <h1>good morning guys</h1>

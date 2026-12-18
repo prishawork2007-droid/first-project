@@ -83,6 +83,10 @@ import React from 'react'
 import ReactEvent from './components/ReactEvent'
 import Conditional from './pages/Conditional'
 import Conditional2 from './pages/Conditional2'
+import Oddeven from './pages/Oddevem'
+import Age from './pages/Age'
+import Amount from './pages/Amount'
+import Lists from './pages/Lists'
 
 
 
@@ -92,6 +96,10 @@ const App = () => {
       <ReactEvent/>
       <Conditional/>
       <Conditional2/>
+      <Oddeven/>
+      <Age/>
+      <Amount/>
+      <Lists/>
     </div>
     
   )

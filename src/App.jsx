@@ -87,19 +87,34 @@ import Oddeven from './pages/Oddevem'
 import Age from './pages/Age'
 import Amount from './pages/Amount'
 import Lists from './pages/Lists'
-
+import Productlistening from './pages/Productlistening'
+import Studentlist from './pages/Studentlist'
+import Counter from './components/Counter'
+import Password from './components/Password'
+import Todo from './components/Todo'
+import Signup from './pages/Signup'
+import Admission from './pages/Admission'
 
 
 const App = () => {
   return (
     <div>
-      <ReactEvent/>
+      {/* <ReactEvent/>
       <Conditional/>
       <Conditional2/>
       <Oddeven/>
       <Age/>
       <Amount/>
       <Lists/>
+      <Productlistening/>
+      <Studentlist/>
+      */}.
+      {/* <Counter/>
+      <Password/>
+      <todo/> */}
+      {/* <Todo/>
+      <Signup/> */}
+      <Admission/>
     </div>
     
   )

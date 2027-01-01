@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 const Navbar = () => {
-    const navlinks=["home","shop","contact","signup","admission","productcard","studentlist","contactus","aboutus"]
+    const navlinks=["home","shop","contact","signup","admission","productcard","studentlist","contactus","aboutus","gallery","Cooking","Watch"]
   return (
     <div>
     <nav className='bg-black uppercase shadow w-full p-2'>

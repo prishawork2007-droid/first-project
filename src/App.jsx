@@ -8,7 +8,9 @@ import Productcard from './components/Productcard'
 import Studentlist from './pages/Studentlist'
 import Contactus from './pages/Contactus'
 import Aboutus from './pages/Aboutus'
-
+import Gallery from './pages/Gallery'
+import Cooking from './pages/cooking'
+import  Watch  from './pages/Watch'
 const App = () => {
   return (
     <div>
@@ -22,6 +24,9 @@ const App = () => {
            <Route path='/Studentlist' element={<Studentlist/>} />
            <Route path='/contactus'  element={<Contactus/>}/>
            <Route path='/aboutus' element={<Aboutus/>} />
+           <Route path='/Gallery' element={<Gallery/>} />
+           <Route path='/Cooking' element={<Cooking/>}/>
+           <Route path='Watch' element={<Watch/>}/>
           </Routes>
         </BrowserRouter>
         
